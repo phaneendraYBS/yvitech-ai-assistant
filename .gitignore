@@ -1,0 +1,13 @@
+﻿.env
+*.env
+backend/.env
+backend/venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+backend/data/qdrant_db/
+.DS_Store
+
+*.db
+*.sqlite*
